@@ -1,0 +1,11 @@
+id,name,device_type,location,expected_report_interval_seconds
+1,device-001,humidity-sensor,zone-2,900
+2,device-002,pressure-sensor,zone-3,900
+3,device-003,gateway,zone-4,900
+4,device-004,temperature-sensor,zone-1,900
+5,device-005,humidity-sensor,zone-2,900
+6,device-006,pressure-sensor,zone-3,900
+7,device-007,gateway,zone-4,900
+8,device-008,temperature-sensor,zone-1,900
+9,device-009,humidity-sensor,zone-2,900
+10,device-010,pressure-sensor,zone-3,900

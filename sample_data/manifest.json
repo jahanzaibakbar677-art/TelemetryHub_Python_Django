@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "num_devices": 10,
+  "hours": 48,
+  "readings_per_hour": 4,
+  "total_readings": 1920
+}
